@@ -5,6 +5,19 @@ All notable changes to `blade-hugeicons` will be documented in this file
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Unreleased
+
+### Added
+
+- **14** new SVG icons, bringing the bundled free icon set to **6,853** icons.
+
+### Changed
+
+- Updated `@hugeicons/core-free-icons` from **^4.4.0** to **^4.5.0**.
+- Regenerated existing SVGs; **109** icons have updated artwork from upstream.
+- Kept **56** icons that are no longer exported upstream so existing views keep working.
+- Updated the README files with the current icon count and Hugeicons source version.
+
 ## v2.1.0 - 2026-11-01
 
 ### Added
